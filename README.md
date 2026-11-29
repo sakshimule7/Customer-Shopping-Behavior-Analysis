@@ -71,7 +71,3 @@ Sakshi Mule
 💼 Data Analyst | Power BI Developer
 📧 Contact via Email
 mulesakshi7@gmail.com
-
----
-
-Tere dashboard ke actual numbers bata de - Total Customers, Total Revenue, Avg Purchase kitna aaya hai - main exact numbers daal ke final wala bhej dungi.
