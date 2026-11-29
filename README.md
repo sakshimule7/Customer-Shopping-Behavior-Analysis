@@ -36,6 +36,9 @@ Component | Description
 
 Screenshot of Dashboard
 
+<img width="1057" height="726" alt="Screenshot 2026-11-29 160127" src="https://github.com/user-attachments/assets/87ef5d5c-e624-41cb-950a-fca8ca40e205" />
+
+
 🧠 Learning Outcomes
 - Analyzing customer behavior using Power BI.
 - Using DAX for dynamic calculations.
